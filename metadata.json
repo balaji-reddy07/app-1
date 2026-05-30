@@ -1,0 +1,6 @@
+{
+  "name": "MediConnect",
+  "description": "A HIPAA-compliant full-stack Healthcare App featuring Doctor Discovery, Real-time Booking, AI Symptom Checker, Secure Medical History Vault, and Biometric login.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
